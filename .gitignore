@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.tar
+dist/
+RELEASE_NOTES.md

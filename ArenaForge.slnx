@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ArenaForge.Core/ArenaForge.Core.csproj" />
+  <Project Path="ArenaForge.App/ArenaForge.App.csproj" />
+  <Project Path="ArenaForge.Tests/ArenaForge.Tests.csproj" />
+</Solution>
